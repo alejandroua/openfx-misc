@@ -200,6 +200,7 @@ FILE(GLOB MISC_SOURCES
   "SupportExt/ofxsTracking.cpp"
   "SupportExt/ofxsTransform3x3.cpp"
   "SupportExt/ofxsTransformInteract.cpp"
+  "SupportExt/ofxsCoreGLCompat.cpp"
   "SupportExt/ofxsRectangleInteract.cpp"
   "SupportExt/*.h"
 )
